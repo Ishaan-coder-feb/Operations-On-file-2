@@ -1,0 +1,4 @@
+ Triangles have 3 sides. 
+ Pi is 3.14. 
+ Area of a rectangle= length * width. 
+ Prime numbers only divide by 1 and themselves. 

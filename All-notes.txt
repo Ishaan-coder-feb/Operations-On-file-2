@@ -1,0 +1,12 @@
+Science-notes.txt: 
+ Planets Orbit the Sun. 
+The Moon causes Tides. 
+ Light is faster than sound. 
+ Plants convert sunlight into food 
+
+Math-notes.txt: 
+ Triangles have 3 sides. 
+ Pi is 3.14. 
+ Area of a rectangle= length * width. 
+ Prime numbers only divide by 1 and themselves. 
+
